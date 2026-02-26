@@ -1,16 +1,15 @@
 {
   "files": {
     "main.css": "/MidtermWebpage/static/css/main.f855e6bc.css",
-    "main.js": "/MidtermWebpage/static/js/main.247e9b55.js",
+    "main.js": "/MidtermWebpage/static/js/main.ac7ad347.js",
     "static/js/453.aea51906.chunk.js": "/MidtermWebpage/static/js/453.aea51906.chunk.js",
     "index.html": "/MidtermWebpage/index.html",
-    "static/media/logo.svg": "/MidtermWebpage/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
     "main.f855e6bc.css.map": "/MidtermWebpage/static/css/main.f855e6bc.css.map",
-    "main.247e9b55.js.map": "/MidtermWebpage/static/js/main.247e9b55.js.map",
+    "main.ac7ad347.js.map": "/MidtermWebpage/static/js/main.ac7ad347.js.map",
     "453.aea51906.chunk.js.map": "/MidtermWebpage/static/js/453.aea51906.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.f855e6bc.css",
-    "static/js/main.247e9b55.js"
+    "static/js/main.ac7ad347.js"
   ]
 }
